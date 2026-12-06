@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Study Garden helps students grow their knowledge through vocabulary, practice quizzes, and study tips.">
+  <title>Study Garden | Grow Your Knowledge</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Study Garden home">
+      <span class="brand-mark">✿</span><span>Study Garden</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#subjects">Subjects</a><a href="#vocabulary">Vocabulary</a>
+      <a href="#practice">Practice</a><a href="#tips">Study Tips</a><a href="#garden">My Garden</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A little learning grows every day</p>
+        <h1>Welcome to your <span>Study Garden</span></h1>
+        <p class="hero-text">A calm, colorful place to review important ideas, learn new vocabulary, and practice what you know. Every correct answer helps your garden grow.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#subjects">Explore subjects <span>→</span></a>
+          <a class="button button-light" href="#practice">Start practicing</a>
+        </div>
+        <div class="hero-note"><span>🌱</span> Learn at your own pace. Grow one step at a time.</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a flower garden">
+        <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="flower flower-a"><i></i><b></b></div><div class="flower flower-b"><i></i><b></b></div>
+        <div class="flower flower-c"><i></i><b></b></div><div class="flower flower-d"><i></i><b></b></div>
+        <div class="butterfly">🦋</div><div class="art-caption">Keep growing!</div>
+      </div>
+    </section>
+
+    <section class="welcome-strip">
+      <div><span class="strip-icon">🌼</span><div><strong>How it works</strong><p>Choose a subject, explore its vocabulary, and test your knowledge.</p></div></div>
+      <div><span class="strip-icon">🌷</span><div><strong>Earn flowers</strong><p>Answer quiz questions correctly to collect flowers in your garden.</p></div></div>
+      <div><span class="strip-icon">🪴</span><div><strong>Track your growth</strong><p>Your flower collection is saved on this device.</p></div></div>
+    </section>
+
+    <section class="section" id="subjects">
+      <div class="section-heading"><p class="eyebrow">Choose where to begin</p><h2>Explore the garden</h2><p>Pick a learning area and build your understanding one topic at a time.</p></div>
+      <div class="subject-grid">
+        <article class="subject-card math-card"><div class="card-icon">➗</div><span class="card-kicker">01 · Patterns & problem solving</span><h3>Mathematics</h3><p>Review variables, equations, and functions while practicing how mathematical ideas connect.</p><a href="#vocabulary">Explore vocabulary <span>→</span></a></article>
+        <article class="subject-card science-card"><div class="card-icon">🔬</div><span class="card-kicker">02 · Discover how things work</span><h3>Science</h3><p>Learn key ideas about cells, energy, and the scientific process.</p><a href="#vocabulary">Explore vocabulary <span>→</span></a></article>
+        <article class="subject-card computer-card"><div class="card-icon">💻</div><span class="card-kicker">03 · Think & create</span><h3>Computer Science</h3><p>Understand computer parts, programs, and the step-by-step thinking behind algorithms.</p><a href="#vocabulary">Explore vocabulary <span>→</span></a></article>
+      </div>
+    </section>
+
+    <section class="section vocabulary-section" id="vocabulary">
+      <div class="section-heading"><p class="eyebrow">Learn the language</p><h2>Vocabulary greenhouse</h2><p>Select a subject, then tap a word to reveal its definition.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter vocabulary by subject">
+        <button class="filter-button active" data-filter="all">All subjects</button>
+        <button class="filter-button" data-filter="math">Mathematics</button>
+        <button class="filter-button" data-filter="science">Science</button>
+        <button class="filter-button" data-filter="computer">Computer Science</button>
+      </div>
+      <div class="vocab-grid" id="vocabGrid">
+        <button class="vocab-card" data-subject="math"><span class="vocab-subject">Mathematics</span><strong>Variable</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">A letter or symbol that represents a number or value that can change.</span></button>
+        <button class="vocab-card" data-subject="math"><span class="vocab-subject">Mathematics</span><strong>Equation</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">A mathematical statement showing that two expressions have the same value.</span></button>
+        <button class="vocab-card" data-subject="math"><span class="vocab-subject">Mathematics</span><strong>Function</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">A relationship that assigns exactly one output to each input.</span></button>
+        <button class="vocab-card" data-subject="science"><span class="vocab-subject">Science</span><strong>Cell</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">The smallest basic unit of a living organism.</span></button>
+        <button class="vocab-card" data-subject="science"><span class="vocab-subject">Science</span><strong>Energy</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">The ability to cause change or do work.</span></button>
+        <button class="vocab-card" data-subject="science"><span class="vocab-subject">Science</span><strong>Hypothesis</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">A testable possible explanation or prediction based on observations.</span></button>
+        <button class="vocab-card" data-subject="computer"><span class="vocab-subject">Computer Science</span><strong>Hardware</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">The physical parts of a computer that can be touched.</span></button>
+        <button class="vocab-card" data-subject="computer"><span class="vocab-subject">Computer Science</span><strong>Software</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">Programs and instructions that tell a computer what to do.</span></button>
+        <button class="vocab-card" data-subject="computer"><span class="vocab-subject">Computer Science</span><strong>Algorithm</strong><span class="vocab-hint">Tap to reveal definition +</span><span class="definition">A clear sequence of steps used to solve a problem or complete a task.</span></button>
+      </div>
+    </section>
+
+    <section class="section practice-section" id="practice">
+      <div class="section-heading"><p class="eyebrow">Put your knowledge to work</p><h2>Practice patch</h2><p>Choose an answer for each question. Correct answers earn a flower.</p></div>
+      <div class="quiz-layout">
+        <div class="quiz-card">
+          <div class="quiz-topline"><span id="questionCount">Question 1 of 6</span><span class="quiz-score">🌸 <span id="roundScore">0</span> this round</span></div>
+          <div class="progress-track"><div id="quizProgress"></div></div>
+          <p class="quiz-subject" id="quizSubject">Mathematics</p>
+          <h3 id="questionText">What does a variable represent?</h3>
+          <div class="answer-list" id="answerList"></div>
+          <div class="feedback" id="feedback" aria-live="polite">Choose the best answer to see your feedback.</div>
+          <div class="quiz-controls"><button class="button button-light" id="restartQuiz">Restart quiz</button><button class="button button-primary" id="nextQuestion" disabled>Next question →</button></div>
+        </div>
+        <aside class="practice-aside"><div class="aside-flower">🌻</div><h3>Every try helps you grow</h3><p>Take your time. Read each choice carefully, and use the vocabulary section if you want to review first.</p><a href="#vocabulary">Review vocabulary →</a></aside>
+      </div>
+    </section>
+
+    <section class="section tips-section" id="tips">
+      <div class="section-heading"><p class="eyebrow">Small habits, strong roots</p><h2>Study tips</h2><p>Simple ways to make your study time more useful.</p></div>
+      <div class="tips-grid">
+        <article class="tip-card"><span>🌿</span><h3>Break it into pieces</h3><p>Study one topic at a time instead of trying to learn everything at once.</p></article>
+        <article class="tip-card"><span>📝</span><h3>Write it in your own words</h3><p>Explain a new idea simply. This can help you see what you understand.</p></article>
+        <article class="tip-card"><span>⏰</span><h3>Take short breaks</h3><p>Give yourself a few minutes to reset between focused study sessions.</p></article>
+        <article class="tip-card"><span>🔁</span><h3>Practice again</h3><p>Return to difficult questions later and notice what has become easier.</p></article>
+      </div>
+    </section>
+
+    <section class="section garden-section" id="garden">
+      <div class="garden-heading"><div><p class="eyebrow">Your progress lives here</p><h2>My progress garden</h2><p>Every flower represents a correct answer you have earned.</p></div><div class="garden-count"><span id="flowerCount">0</span><small>flowers earned</small></div></div>
+      <div class="garden-bed" id="gardenBed"><div class="garden-ground"></div><p class="empty-garden" id="emptyGarden">Your garden is waiting to bloom. Try the practice quiz to earn your first flower! 🌱</p><div class="earned-flowers" id="earnedFlowers" aria-label="Your earned flowers"></div></div>
+      <div class="garden-footer"><span>🌱 Keep learning and your garden will keep growing.</span><button id="resetProgress" class="text-button">Reset my progress</button></div>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#home">✿ Study Garden</a><p>Grow your knowledge, one subject at a time.</p><a href="#home">Back to top ↑</a></footer>
+  <div class="flower-pop" id="flowerPop" aria-live="polite"><span>🌸</span><strong>Great work!</strong><small>You earned a flower.</small></div>
+</body>
+</html>
